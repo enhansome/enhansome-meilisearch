@@ -99,12 +99,12 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 #### SDK
 
-* [JavaScript](https://github.com/meilisearch/meilisearch-js) ⭐ 872 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-30
-* [PHP](https://github.com/meilisearch/meilisearch-php) ⭐ 760 | 🐛 45 | 🌐 PHP | 📅 2026-11-25
-* [Golang](https://github.com/meilisearch/meilisearch-go) ⭐ 684 | 🐛 7 | 🌐 Go | 📅 2026-11-26
+* [JavaScript](https://github.com/meilisearch/meilisearch-js) ⭐ 872 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-02
+* [PHP](https://github.com/meilisearch/meilisearch-php) ⭐ 761 | 🐛 45 | 🌐 PHP | 📅 2026-11-25
+* [Golang](https://github.com/meilisearch/meilisearch-go) ⭐ 684 | 🐛 8 | 🌐 Go | 📅 2026-11-26
 * [Python](https://github.com/meilisearch/meilisearch-python) ⭐ 608 | 🐛 30 | 🌐 Python | 📅 2026-11-12
 * [Rust](https://github.com/meilisearch/meilisearch-rust) ⭐ 432 | 🐛 77 | 🌐 Rust | 📅 2026-11-12
-* [.Net](https://github.com/meilisearch/meilisearch-dotnet) ⭐ 344 | 🐛 82 | 🌐 C# | 📅 2026-11-11
+* [.Net](https://github.com/meilisearch/meilisearch-dotnet) ⭐ 345 | 🐛 82 | 🌐 C# | 📅 2026-11-11
 * [Java](https://github.com/meilisearch/meilisearch-java) ⭐ 247 | 🐛 63 | 🌐 Java | 📅 2026-10-14
 * [Ruby](https://github.com/meilisearch/meilisearch-ruby) ⭐ 227 | 🐛 47 | 🌐 Ruby | 📅 2026-10-19
 * [Swift](https://github.com/meilisearch/meilisearch-swift) ⭐ 96 | 🐛 78 | 🌐 Swift | 📅 2026-07-07
@@ -112,9 +112,9 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 #### Framework Integrations
 
-* [Laravel](https://github.com/laravel/scout) ⭐ 1,682 | 🐛 6 | 🌐 PHP | 📅 2026-11-17 - Official Laravel-Scout package
-* [Ruby on Rails](https://github.com/meilisearch/meilisearch-rails) ⭐ 360 | 🐛 51 | 🌐 Ruby | 📅 2026-11-17
-* [Symfony](https://github.com/meilisearch/meilisearch-symfony) ⭐ 154 | 🐛 20 | 🌐 PHP | 📅 2026-12-01
+* [Laravel](https://github.com/laravel/scout) ⭐ 1,683 | 🐛 6 | 🌐 PHP | 📅 2026-11-17 - Official Laravel-Scout package
+* [Ruby on Rails](https://github.com/meilisearch/meilisearch-rails) ⭐ 360 | 🐛 52 | 🌐 Ruby | 📅 2026-11-17
+* [Symfony](https://github.com/meilisearch/meilisearch-symfony) ⭐ 154 | 🐛 17 | 🌐 PHP | 📅 2026-12-02
 
 #### Front-End Integrations
 
@@ -131,7 +131,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 ### Community Integrations
 
-* [Medusa](https://github.com/medusajs/medusa/tree/master/packages/medusa-plugin-meilisearch) ⭐ 37,538 | 🐛 127 | 🌐 TypeScript | 📅 2026-12-01 - Plugin for Medusa
+* [Medusa](https://github.com/medusajs/medusa/tree/master/packages/medusa-plugin-meilisearch) ⭐ 37,583 | 🐛 137 | 🌐 TypeScript | 📅 2026-12-02 - Plugin for Medusa
 
 * [meilisync](https://github.com/meilisync/meilisync) ⭐ 384 | 🐛 57 | 🌐 Python | 📅 2026-05-17 - Real time data sync from MySQL, PostgreSQL, or MongoDB
 
@@ -139,7 +139,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 * [Yii2](https://github.com/zhuzixian520/yii2-meilisearch) ⭐ 116 | 🐛 0 | 🌐 PHP | 📅 2022-02-21 - Yii2 framework extension
 
-* [Async Python SDK](https://github.com/sanders41/meilisearch-python-async) ⭐ 98 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - An asynchronous Python client
+* [Async Python SDK](https://github.com/sanders41/meilisearch-python-async) ⭐ 98 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - An asynchronous Python client
 
 * [django-meili](https://github.com/ikollipara/django-meili) ⭐ 85 | 🐛 1 | 🌐 Python | 📅 2026-02-25 - Django integration with Meilisearch
 
@@ -161,7 +161,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 * [Kotlin](https://github.com/nemoengineering/meilisearch-kotlin) ⭐ 5 | 🐛 10 | 🌐 Kotlin | 📅 2025-02-26 - A Kotlin wrapper
 
-* [Nest-MeiliSearch](https://github.com/Console45/nest-meilisearch) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2022-10-16 - A NestJS wrapper for the [JavaScript integration](https://github.com/meilisearch/meilisearch-js) ⭐ 872 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-30
+* [Nest-MeiliSearch](https://github.com/Console45/nest-meilisearch) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2022-10-16 - A NestJS wrapper for the [JavaScript integration](https://github.com/meilisearch/meilisearch-js) ⭐ 872 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-02
 
 * [django-meilisearch-indexer](https://github.com/Jordan-Kowal/django-meilisearch-indexer) ⚠️ Archived - Meilisearch indexer for django models and related utilities
 
@@ -205,7 +205,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 #### Miscellaneous
 
-* [instant-meilisearch](https://github.com/meilisearch/instant-meilisearch) ⭐ 534 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-12 - A plugin to establish the communication between Meilisearch and the open-source [InstantSearch](https://github.com/algolia/instantsearch.js) ⭐ 4,064 | 🐛 219 | 🌐 TypeScript | 📅 2026-12-01 tools (powered by Algolia)
+* [instant-meilisearch](https://github.com/meilisearch/instant-meilisearch) ⭐ 534 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-12 - A plugin to establish the communication between Meilisearch and the open-source [InstantSearch](https://github.com/algolia/instantsearch.js) ⭐ 4,063 | 🐛 225 | 🌐 TypeScript | 📅 2026-12-02 tools (powered by Algolia)
 * [docs-scraper](https://github.com/meilisearch/docs-scraper) ⭐ 347 | 🐛 25 | 🌐 Python | 📅 2026-02-10 -  A scraper tool to automatically read the content of your documentation and store it into Meilisearch.
 * [docs-searchbar.js](https://github.com/meilisearch/docs-searchbar.js) ⚠️ Archived - A search bar integration for all kinds of documentation
 
@@ -213,7 +213,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 * [Meilisearch-UI](https://github.com/eyeix/meilisearch-ui) ⭐ 787 | 🐛 7 | 🌐 TypeScript | 📅 2026-09-08 -  A dashboard / UI to manage instances
 * [Laravel Site Search](https://github.com/spatie/laravel-site-search/) ⭐ 310 | 🐛 0 | 🌐 PHP | 📅 2026-11-06 - Create a full-text search index by crawling your site
-* [meilisearch-docsearch](https://github.com/tauri-apps/meilisearch-docsearch) ⭐ 175 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - A quick search component for Meilisearch, inspired by algolia/docsearch.
+* [meilisearch-docsearch](https://github.com/tauri-apps/meilisearch-docsearch) ⭐ 175 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-02 - A quick search component for Meilisearch, inspired by algolia/docsearch.
 * [Meiliadmin](https://github.com/kaermorchen/meiliadmin) ⭐ 110 | 🐛 20 | 🌐 JavaScript | 📅 2026-04-24 - A dashboard for Meilisearch
 * [Laravel MeiliTools](https://github.com/dwarfhq/laravel-meilitools) ⭐ 99 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Additional tools for Laravel Scout 9+ integration
 * [Meiliweb](https://github.com/bpolaszek/meiliweb) ⭐ 71 | 🐛 2 | 🌐 Vue | 📅 2026-11-20 - Yet another dashboard / UI for Meilisearch
@@ -240,18 +240,18 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 *See Meilisearch in action*
 
-* [Ecommerce demo](https://github.com/meilisearch/ecommerce-demo) ⭐ 109 | 🐛 5 | 🌐 Vue | 📅 2025-09-01 - Ecommerce website using multi-select facets, range and rating filtering, and pagination
-* [SaaS demo](https://github.com/meilisearch/saas-demo) ⭐ 105 | 🐛 3 | 🌐 PHP | 📅 2025-09-01 - App search in a CRM SaaS using multi-index search and tenant tokens
-* [Meilisearch x MoMA](https://github.com/meilisearch/demos/tree/main/src/MoMA) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Search through the Museum Of Modern Art Collection
-* [Search in Nobel Prizes with Meilisearch](https://github.com/meilisearch/demos/tree/main/src/nobel-prizes) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Search through all Nobel Prize winners and their details
-* [Meilisearch finds RubyGems](https://github.com/meilisearch/demos/tree/main/src/finding-rubygems) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Find Ruby gems
-* [Finding Crates](https://github.com/meilisearch/demos/tree/main/src/finding-crates) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Find Rust crates
-* [Meilisearch finds PyPI packages](https://github.com/meilisearch/demos/tree/main/src/finding-pypi) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Find Python packages
-* [Geosearch demo](https://github.com/meilisearch/demos/tree/main/src/geo-javascript) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Use Google Maps and Meilisearch to geo search across 30,000 cities
-* [Tenant token demo](https://github.com/meilisearch/demos/tree/main/src/tenant-token) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Learn how to use the multi-tenant token feature
-* [Typo tolerance demo](https://github.com/meilisearch/demos/tree/main/src/typo-tolerance) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Play with the typo tolerance feature and browse through a book collection
-* [Meilisearch Demos](https://github.com/meilisearch/demos) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-05-20 - Meilisearch demos repository
-* [Where To Watch](https://github.com/meilisearch/demo-movies) ⭐ 87 | 🐛 19 | 🌐 JavaScript | 📅 2026-03-01 - An application to help you find streaming platforms to watch movies
+* [Ecommerce demo](https://github.com/meilisearch/ecommerce-demo) ⭐ 109 | 🐛 5 | 🌐 Vue | 📅 2026-12-01 - Ecommerce website using multi-select facets, range and rating filtering, and pagination
+* [SaaS demo](https://github.com/meilisearch/saas-demo) ⭐ 105 | 🐛 3 | 🌐 PHP | 📅 2026-12-01 - App search in a CRM SaaS using multi-index search and tenant tokens
+* [Meilisearch x MoMA](https://github.com/meilisearch/demos/tree/main/src/MoMA) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Search through the Museum Of Modern Art Collection
+* [Search in Nobel Prizes with Meilisearch](https://github.com/meilisearch/demos/tree/main/src/nobel-prizes) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Search through all Nobel Prize winners and their details
+* [Meilisearch finds RubyGems](https://github.com/meilisearch/demos/tree/main/src/finding-rubygems) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Find Ruby gems
+* [Finding Crates](https://github.com/meilisearch/demos/tree/main/src/finding-crates) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Find Rust crates
+* [Meilisearch finds PyPI packages](https://github.com/meilisearch/demos/tree/main/src/finding-pypi) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Find Python packages
+* [Geosearch demo](https://github.com/meilisearch/demos/tree/main/src/geo-javascript) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Use Google Maps and Meilisearch to geo search across 30,000 cities
+* [Tenant token demo](https://github.com/meilisearch/demos/tree/main/src/tenant-token) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Learn how to use the multi-tenant token feature
+* [Typo tolerance demo](https://github.com/meilisearch/demos/tree/main/src/typo-tolerance) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Play with the typo tolerance feature and browse through a book collection
+* [Meilisearch Demos](https://github.com/meilisearch/demos) ⭐ 91 | 🐛 53 | 🌐 CoffeeScript | 📅 2026-12-01 - Meilisearch demos repository
+* [Where To Watch](https://github.com/meilisearch/demo-movies) ⭐ 87 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-01 - An application to help you find streaming platforms to watch movies
 * [Matching Strategy](https://matching-strategy.meilisearch.com) - See the different matching strategies in action
 
 **[⬆ back to top](#table-of-contents)**
@@ -286,7 +286,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 ### Repositories
 
-* [Meilisearch](https://github.com/meilisearch/Meilisearch) ⭐ 60,072 | 🐛 322 | 🌐 Rust | 📅 2026-11-30
+* [Meilisearch](https://github.com/meilisearch/Meilisearch) ⭐ 60,087 | 🐛 330 | 🌐 Rust | 📅 2026-12-02
 * [milli](https://github.com/meilisearch/milli/) ⚠️ Archived - Meilisearch's core engine
 * [Product repository](https://github.com/meilisearch/product) ⭐ 57 | 🐛 29 | 📅 2023-10-23
 
@@ -322,4 +322,4 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
